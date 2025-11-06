@@ -1,0 +1,1 @@
+variable "namespace" { default = "microservices" }
